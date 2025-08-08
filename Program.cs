@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace act4.Who_are_you.Really
+namespace Activity_5
 {
     internal class Program
     {
@@ -28,3 +28,4 @@ namespace act4.Who_are_you.Really
         }
     }
 }
+
